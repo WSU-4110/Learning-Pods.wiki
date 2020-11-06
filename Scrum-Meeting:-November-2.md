@@ -19,3 +19,15 @@ Challenges<br>
 <li>Fixing front end design bugs and css/html bugs</li>
 </ul>
 <hr>
+Dylan: Calendar<br>
+Challenges<br>
+<ul>
+<li>Fixing CSS and html</li>
+</ul>
+<hr>
+Brennan: Email Reminders<br>
+Challenges<br>
+<ul>
+<li>Getting emails to send out</li>
+</ul>
+<hr>
