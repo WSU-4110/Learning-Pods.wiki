@@ -1,4 +1,4 @@
-Scrum meeting - 12/02/2020 - 7:00 pm <hr><br>
+Scrum meeting - 12/07/2020 - 7:00 pm <hr><br>
 Revisited challenges from previous scrum meeting and discussed progress<br>
 <hr>
 <strong>Dakota</strong>: FR13 -- Scheduling Meetings based on grade and zip code<br>
